@@ -1,23 +1,18 @@
 {
-  "_comment": "Flux d'evenements de monde de Panoplia. Le jeu relit ce fichier au demarrage puis toutes les 5 minutes : editer ce fichier ici publie un evenement EN DIRECT, sans mise a jour du jeu. Un evenement est actif dans l'intervalle demi-ouvert [startsAt, endsAt) (dates ISO 8601, UTC). `modifiers` et chacun de ses champs sont FACULTATIFS : un champ absent = aucun effet sur ce domaine (multiplicateur neutre 1). Le levier de butin plus riche est itemBudgetLuckFactor (entier de 1 a 3, best-of-N sur le budget de l'objet genere) ; setChannelChanceMultiplier ne pilote que la part de panoplies dans un booster (l'ancien champ lootRarityWeightMultipliers est retire, IDEE-322 : seule son entree rarity_set restait vivante, elle est encore lue en repli mais n'est plus a utiliser dans un nouvel evenement). L'evenement ci-dessous est un EXEMPLE A DATES PASSEES (donc toujours inactif), garde comme gabarit. `links` (IDEE-246, BACKLOG.md) : tableau de liens affiches par l'ecran Reglages du jeu, chaque entree { id, kind, label: {fr,en}, url, platform? }. kind vaut community/support/rate ; platform (itch/gamejolt/newgrounds) ne compte que pour kind=rate. url DOIT commencer par https:// (sinon l'entree entiere est rejetee) ; un id en double ne garde que la premiere occurrence. links est VIDE ici tant qu'aucune plateforme communautaire reelle n'existe (zero lien code en dur dans le jeu, jamais de lien invente). ATTENTION : ce fichier est lu par les JOUEURS. Pour essayer un evenement ou un lien, editer events-staging.json, que seules les builds de test et le staging consultent.",
+  "_comment": "Flux d'evenements de monde de Panoplia. Le jeu relit ce fichier au demarrage puis toutes les 5 minutes : editer ce fichier ici publie un evenement EN DIRECT, sans mise a jour du jeu. Un evenement est actif dans l'intervalle demi-ouvert [startsAt, endsAt) (dates ISO 8601, UTC). `modifiers` et chacun de ses champs sont FACULTATIFS : un champ absent = aucun effet sur ce domaine (multiplicateur neutre 1). Le levier de butin plus riche est itemBudgetLuckFactor (entier de 1 a 3, best-of-N sur le budget de l'objet genere) ; setChannelChanceMultiplier ne pilote que la part de panoplies dans un booster (l'ancien champ lootRarityWeightMultipliers est retire, IDEE-322 : seule son entree rarity_set restait vivante, elle est encore lue en repli mais n'est plus a utiliser dans un nouvel evenement). Le gabarit d'evenement vit dans events-staging.json, pas ici : un evenement a dates passees laisse dans ce fichier s'affiche chez les joueurs sous « Passés », comme s'il avait eu lieu. `links` (IDEE-246, BACKLOG.md) : tableau de liens affiches par l'ecran Reglages du jeu, chaque entree { id, kind, label: {fr,en}, url, platform? }. kind vaut community/support/rate ; platform (itch/gamejolt/newgrounds) ne compte que pour kind=rate. url DOIT commencer par https:// (sinon l'entree entiere est rejetee) ; un id en double ne garde que la premiere occurrence. Aucun texte d'evenement ne nomme une boutique (Apple le refuse dans son app), et chaque lien porte sa `platform`. ATTENTION : ce fichier est lu par les JOUEURS. Pour essayer un evenement ou un lien, editer events-staging.json, que seules les builds de test et le staging consultent.",
   "events": [
     {
-      "id": "example_hell_unleashed",
+      "id": "privacy_policy_v2",
       "title": {
-        "fr": "Les Enfers se déchaînent",
-        "en": "Hell Unleashed"
+        "fr": "La politique de confidentialité a changé",
+        "en": "The privacy policy has changed"
       },
       "text": {
-        "fr": "Un souffle brûlant traverse le royaume : les monstres qui en émergent sont plus résistants et plus féroces que jamais, mais leurs dépouilles regorgent de butin.",
-        "en": "A scorching wind sweeps the realm: the monsters it spawns are tougher and fiercer than ever, but their remains overflow with loot."
+        "fr": "Elle est passée à sa version 2 le 25 décembre 2026. Elle nomme maintenant chaque service que le jeu appelle, et dit comment supprimer votre compte. À lire sur osiria.games, page « Confidentialité ».",
+        "en": "It moved to version 2 on 25 December 2026. It now names every service the game calls, and says how to delete your account. Read it on osiria.games, “Privacy” page."
       },
-      "startsAt": "2026-01-01T00:00:00Z",
-      "endsAt": "2026-01-08T00:00:00Z",
-      "modifiers": {
-        "opponentStatMultiplier": 1.5,
-        "goldMultiplier": 1.2,
-        "setChannelChanceMultiplier": 1.5
-      }
+      "startsAt": "2026-12-25T00:00:00Z",
+      "endsAt": "2027-01-24T00:00:00Z"
     }
   ],
   "links": [

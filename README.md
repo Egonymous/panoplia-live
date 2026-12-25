@@ -19,12 +19,13 @@ normalement, simplement sans événement.
 1. Essayer d'abord dans `events-staging.json`.
 2. Une fois satisfait, reporter l'entrée dans `events.json`.
 
-Le fichier livré contient un événement d'exemple **à dates passées** (donc
+`events-staging.json` garde un événement d'exemple **à dates passées** (donc
 inactif) qui sert de gabarit : le dupliquer et ajuster titre, texte, dates et
-modificateurs.
+modificateurs. Il n'a pas sa place dans `events.json` : le jeu montre aux
+joueurs les événements terminés, sous « Passés ». Une simple annonce, sans
+effet sur le jeu, ne porte pas de `modifiers`.
 
 Champs : `id`, `title` (`fr`/`en`), `text` (`fr`/`en`), `startsAt`, `endsAt`,
 et `modifiers` — facultatif, tout comme chacun de ses champs (un champ absent
 n'a aucun effet) : `opponentStatMultiplier`, `goldMultiplier`,
-`lootRarityWeightMultipliers` (clés valides : `rarity_common`, `rarity_rare`,
-`rarity_epic`, `rarity_set`).
+`itemBudgetLuckFactor` (entier de 1 à 3), `setChannelChanceMultiplier`.
