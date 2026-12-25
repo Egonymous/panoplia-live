@@ -34,6 +34,19 @@
       "modifiers": {
         "goldMultiplier": 1.1
       }
+    },
+    {
+      "id": "privacy_policy_v2",
+      "title": {
+        "fr": "La politique de confidentialité a changé",
+        "en": "The privacy policy has changed"
+      },
+      "text": {
+        "fr": "Elle est passée à sa version 2 le 25 décembre 2026. Elle nomme maintenant chaque service que le jeu appelle, et dit comment supprimer votre compte. À lire sur osiria.games, page « Confidentialité ».",
+        "en": "It moved to version 2 on 25 December 2026. It now names every service the game calls, and says how to delete your account. Read it on osiria.games, “Privacy” page."
+      },
+      "startsAt": "2026-12-25T00:00:00Z",
+      "endsAt": "2027-01-24T00:00:00Z"
     }
   ],
   "links": [
